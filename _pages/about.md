@@ -27,6 +27,9 @@ Contact: feipenghuang@umass.edu
 
 ## News
 
+### Novermber 2026
+It was a memorable week at the 11th Meeting of the Western Hemisphere Shorebird Group in La Paz, Mexico! I gave a talk in the Hudsonian Godwit symposium, visited booby and frigatebird colonies, went snorkeling for the first time (with California sea lions!), and saw the Baja California endemic Gray Thrasher right on the campus where the meeting was held!
+
 ### October 2026
 Fun to teach new grad students about data management, hiring, mentoring, and fieldwork risk and safety!
 
