@@ -19,7 +19,9 @@ author_profile: true
 
 [1] Puleo, L., **F. Huang**, M. Stager, and N.R. Senner. 2025. Flexibility in the face of climate change? A rapid and dramatic shift toward later spring migration in Hudsonian Godwits (*Limosa haemastica*). Proceedings B, 292 (2051): 20250982. <a href = "https://royalsocietypublishing.org/rspb/article/292/2051/20250982/234635/Flexibility-in-the-face-of-climate-change-A-rapid" target="_blank">[link]</a>
 
-## Community Science Reports
+## Community Science Reports / Field Guides
+
+[3] 冠头岭迁徙猛禽图鉴 (A Field Guide to the Raptors of Guantouling). Guangxi Biodiversity Research and Conservation Association. 2021.
 
 [2] 广西南宁城市绿地生物多样性公民科学报告 (A Community Science Report on Biodiversity in Urban Green Spaces in Nanning, Guangxi). Guangxi Biodiversity Research and Conservation Association. 2021. <a href="{{ '/files/广西南宁城市绿地生物多样性公民科学报告.pdf' | relative_url }}" target="_blank">[link]</a>
 
