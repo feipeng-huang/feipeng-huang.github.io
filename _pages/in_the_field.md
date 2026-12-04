@@ -7,6 +7,14 @@ author_profile: true
 
 {% include base_path %}
 
+### Shorebirds 2026
+
+<p align="center"> <img src="/images/PR_STSA_2.jpg" alt="Stilt Sandpiper" width="500"> </p>
+
+<p align="center"> <img src="/images/PR_STSA_1.jpg" alt="Stilt Sandpiper" width="500"> </p>
+
+<p align="center"> <em>La Parguera – a town in Puerto Rico with 400 Stilt Sandpipers!</em> </p>
+
 ### Qinghai 2026
 
 <p align="center"> <img src="/images/Mongolian Ground Jay.jpg" alt="Mongolian Ground Jay" width="500"> </p>
